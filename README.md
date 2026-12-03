@@ -172,6 +172,7 @@ Reusable instructions that shape how coding agents work: skill packages, reposit
 - **[AGENTS.md](https://github.com/agentsmd/agents.md)**: Open format for repository instructions that guide coding agents. `MIT` · Specification
 - **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)**: Collection of rule files that customize agent behavior per stack. `CC0-1.0` · Markdown
 - **[llm-prompts](https://sr.ht/~jamesponddotco/llm-prompts/)**: Collection of prompts for coding, code review, writing and brainstorming. `CC0-1.0` · Markdown · SourceHut
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)**: Claude Code skills for auditing technical SEO, checking links, and drafting structured data for public websites. `MIT` · Claude Code
 
 ## Protocols and MCP Servers
 
