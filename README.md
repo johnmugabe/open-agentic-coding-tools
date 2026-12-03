@@ -144,6 +144,7 @@ Workflow engines, browser automation and CI integrations that trigger, schedule 
 - **[Prefect](https://github.com/PrefectHQ/prefect)**: Python workflow orchestration for resilient pipelines and scheduled jobs. `Apache-2.0` · Python
 - **[Huginn](https://github.com/huginn/huginn)**: Self-hosted agents that monitor sources and act on your behalf. `MIT` · Ruby
 - **[OpenClaw](https://github.com/openclaw/openclaw)**: General-purpose personal AI agent that runs on any OS; not coding-specific. `MIT` · TypeScript
+- **[Orkas](https://github.com/Orkas-AI/Orkas)**: Desktop workspace that coordinates coding agents and schedules workflows within local projects. `MIT` · JavaScript
 - **[Browser Use](https://github.com/browser-use/browser-use)**: Library that lets agents drive a real browser for web tasks and testing. `MIT` · Python
 - **[Stagehand](https://github.com/browserbase/stagehand)**: SDK for agents to act on and extract data from any website. `MIT` · TypeScript
 - **[Codex GitHub Action](https://github.com/openai/codex-action)**: Runs Codex CLI inside GitHub Actions workflows for reviews, fixes and automation. `Apache-2.0` · JavaScript
